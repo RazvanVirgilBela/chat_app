@@ -10,3 +10,4 @@ flutter run -d <device-id>
 ```
 
 Use `flutter devices` to find an available Android device or iOS simulator.
+# chat_app
